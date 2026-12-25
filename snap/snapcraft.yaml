@@ -7,18 +7,18 @@ description: |
   MarkItDown converts PDF, Word, Excel, PowerPoint, HTML, images, audio and
   other files to Markdown, ready to use with text tools and language models.
 
-  **Examples**
+  **Getting started**
+
+  Convert a file, or text from standard input:
 
      markitdown ./report.pdf -o ./report.md
      markitdown ./slides.pptx
      cat ./page.html | markitdown -x html
 
-  **File access**
+  **Access**
 
-  MarkItDown can use files in your home directory. To also use USB drives
-  and other removable media (/media, /mnt), run:
-
-     sudo snap connect markitdown:removable-media
+  MarkItDown can use files in your home directory. Audio is sent to Google's
+  Speech Recognition service to be transcribed.
 license: MIT
 grade: stable
 confinement: strict
